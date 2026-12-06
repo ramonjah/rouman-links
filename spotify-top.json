@@ -2,7 +2,7 @@
   "provider": "Spotify",
   "artistId": "1l3F9u1ySUlZbp3cbl4ZmZ",
   "source": "https://open.spotify.com/embed/artist/1l3F9u1ySUlZbp3cbl4ZmZ",
-  "updatedAt": "2026-12-05T15:42:34.802313+00:00",
+  "updatedAt": "2026-12-06T15:44:33.046068+00:00",
   "tracks": [
     {
       "catalogIndex": 32,
@@ -68,22 +68,22 @@
       "url": "https://open.spotify.com/track/2YdtiHe77VizpfI2XxdnZi"
     },
     {
-      "catalogIndex": 4,
-      "artist": "Rouman, Krot",
-      "cover": null,
-      "preview": "https://p.scdn.co/mp3-preview/19c887ed53d756264f404e54c8eade2aea44ebc9",
-      "rank": 8,
-      "title": "F**K Like a G",
-      "url": "https://open.spotify.com/track/4eGxIGQZsuo1uGA5mfBtcm"
-    },
-    {
       "catalogIndex": 9,
       "artist": "Rouman, Dominator, Logan D",
       "cover": null,
       "preview": "https://p.scdn.co/mp3-preview/d969c79899de74e98da3eb2083e1514f41265689",
-      "rank": 9,
+      "rank": 8,
       "title": "Filthy Dog - Rouman Remix",
       "url": "https://open.spotify.com/track/3GP5z4ReuCGpqbjP7NhTwz"
+    },
+    {
+      "catalogIndex": 4,
+      "artist": "Rouman, Krot",
+      "cover": null,
+      "preview": "https://p.scdn.co/mp3-preview/19c887ed53d756264f404e54c8eade2aea44ebc9",
+      "rank": 9,
+      "title": "F**K Like a G",
+      "url": "https://open.spotify.com/track/4eGxIGQZsuo1uGA5mfBtcm"
     },
     {
       "catalogIndex": 35,
