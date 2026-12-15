@@ -2,7 +2,7 @@
   "provider": "Spotify",
   "artistId": "1l3F9u1ySUlZbp3cbl4ZmZ",
   "source": "https://open.spotify.com/embed/artist/1l3F9u1ySUlZbp3cbl4ZmZ",
-  "updatedAt": "2026-12-13T21:47:34.485540+00:00",
+  "updatedAt": "2026-12-15T01:58:11.463436+00:00",
   "tracks": [
     {
       "catalogIndex": 32,
@@ -52,7 +52,7 @@
     {
       "catalogIndex": null,
       "artist": "Rouman",
-      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0295768ef9f759048c69d2a252",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0295768ef9f759048c69d2a252",
       "preview": "https://p.scdn.co/mp3-preview/c5b5bbd222bfbe539485b6c744d6848007106460",
       "rank": 6,
       "title": "You Wanna Hear It",
