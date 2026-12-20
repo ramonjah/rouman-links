@@ -2,7 +2,7 @@
   "provider": "Spotify",
   "artistId": "1l3F9u1ySUlZbp3cbl4ZmZ",
   "source": "https://open.spotify.com/embed/artist/1l3F9u1ySUlZbp3cbl4ZmZ",
-  "updatedAt": "2026-12-19T12:21:13.531316+00:00",
+  "updatedAt": "2026-12-20T12:27:55.417496+00:00",
   "tracks": [
     {
       "catalogIndex": 32,
@@ -23,47 +23,65 @@
       "url": "https://open.spotify.com/track/3d0m4OiVZVWLVqQjzwFib3"
     },
     {
-      "catalogIndex": 5,
-      "artist": "AC13, Rouman",
-      "cover": null,
-      "preview": "https://p.scdn.co/mp3-preview/6c3728af047f4298cfee701c8ed4606ad40b4e53",
-      "rank": 3,
-      "title": "Cinderblock",
-      "url": "https://open.spotify.com/track/3CCpHo6EjjTQM5uDu0WLAt"
-    },
-    {
       "catalogIndex": 16,
       "artist": "Teddy Killerz, Rouman",
       "cover": null,
       "preview": "https://p.scdn.co/mp3-preview/1869b125e76841ad55a49477d2a03c913d58377d",
-      "rank": 4,
+      "rank": 3,
       "title": "Smoke",
       "url": "https://open.spotify.com/track/1KOf7TufVlyet5ngYIIrpg"
+    },
+    {
+      "catalogIndex": 5,
+      "artist": "AC13, Rouman",
+      "cover": null,
+      "preview": "https://p.scdn.co/mp3-preview/6c3728af047f4298cfee701c8ed4606ad40b4e53",
+      "rank": 4,
+      "title": "Cinderblock",
+      "url": "https://open.spotify.com/track/3CCpHo6EjjTQM5uDu0WLAt"
+    },
+    {
+      "catalogIndex": null,
+      "artist": "Rouman, Lowriderz",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0240c3ba3f04f993a25dbafcf8",
+      "preview": "https://p.scdn.co/mp3-preview/5f382fd4c456a14a2046c18730845f0a1fa1fa05",
+      "rank": 5,
+      "title": "Destroy It",
+      "url": "https://open.spotify.com/track/3A5HQHuigNfsB8NoUfZu6m"
     },
     {
       "catalogIndex": 34,
       "artist": "Rouman",
       "cover": null,
       "preview": "https://p.scdn.co/mp3-preview/fc0a468dd390f87b8efba21f2864f9a8bed5eb2a",
-      "rank": 5,
+      "rank": 6,
       "title": "Click Clack",
       "url": "https://open.spotify.com/track/4B4KhxZ5RdQkl60rDvjLA6"
     },
     {
       "catalogIndex": null,
       "artist": "Rouman",
-      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0295768ef9f759048c69d2a252",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0295768ef9f759048c69d2a252",
       "preview": "https://p.scdn.co/mp3-preview/c5b5bbd222bfbe539485b6c744d6848007106460",
-      "rank": 6,
+      "rank": 7,
       "title": "You Wanna Hear It",
       "url": "https://open.spotify.com/track/2YdtiHe77VizpfI2XxdnZi"
+    },
+    {
+      "catalogIndex": 9,
+      "artist": "Rouman, Dominator, Logan D",
+      "cover": null,
+      "preview": "https://p.scdn.co/mp3-preview/d969c79899de74e98da3eb2083e1514f41265689",
+      "rank": 8,
+      "title": "Filthy Dog - Rouman Remix",
+      "url": "https://open.spotify.com/track/3GP5z4ReuCGpqbjP7NhTwz"
     },
     {
       "catalogIndex": 33,
       "artist": "Rouman",
       "cover": null,
       "preview": "https://p.scdn.co/mp3-preview/763bf04e05030e1aa785e19a89af5a7719f7ae41",
-      "rank": 7,
+      "rank": 9,
       "title": "The Gun Go Wow",
       "url": "https://open.spotify.com/track/5KD5xz54p4LjNXCszY4Bm8"
     },
@@ -72,27 +90,9 @@
       "artist": "Rouman, Krot",
       "cover": null,
       "preview": "https://p.scdn.co/mp3-preview/19c887ed53d756264f404e54c8eade2aea44ebc9",
-      "rank": 8,
+      "rank": 10,
       "title": "F**K Like a G",
       "url": "https://open.spotify.com/track/4eGxIGQZsuo1uGA5mfBtcm"
-    },
-    {
-      "catalogIndex": 9,
-      "artist": "Rouman, Dominator, Logan D",
-      "cover": null,
-      "preview": "https://p.scdn.co/mp3-preview/d969c79899de74e98da3eb2083e1514f41265689",
-      "rank": 9,
-      "title": "Filthy Dog - Rouman Remix",
-      "url": "https://open.spotify.com/track/3GP5z4ReuCGpqbjP7NhTwz"
-    },
-    {
-      "catalogIndex": 35,
-      "artist": "Rouman",
-      "cover": null,
-      "preview": "https://p.scdn.co/mp3-preview/8f3152eb1bada291057cb28b82c31a8f84bfd788",
-      "rank": 10,
-      "title": "Push To Dist",
-      "url": "https://open.spotify.com/track/0bMny2CJ2OAUh7txLAGr7n"
     }
   ]
 }
