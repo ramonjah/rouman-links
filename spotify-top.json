@@ -2,7 +2,7 @@
   "provider": "Spotify",
   "artistId": "1l3F9u1ySUlZbp3cbl4ZmZ",
   "source": "https://open.spotify.com/embed/artist/1l3F9u1ySUlZbp3cbl4ZmZ",
-  "updatedAt": "2026-12-21T15:36:10.734804+00:00",
+  "updatedAt": "2026-12-22T14:12:20.456665+00:00",
   "tracks": [
     {
       "catalogIndex": 32,
@@ -14,11 +14,20 @@
       "url": "https://open.spotify.com/track/5TiSAIJWGorkvEoBMwAGRO"
     },
     {
+      "catalogIndex": 5,
+      "artist": "AC13, Rouman",
+      "cover": null,
+      "preview": "https://p.scdn.co/mp3-preview/6c3728af047f4298cfee701c8ed4606ad40b4e53",
+      "rank": 2,
+      "title": "Cinderblock",
+      "url": "https://open.spotify.com/track/3CCpHo6EjjTQM5uDu0WLAt"
+    },
+    {
       "catalogIndex": 36,
       "artist": "Rouman",
       "cover": null,
       "preview": "https://p.scdn.co/mp3-preview/a18920bb324be9355977ef18e87fc35c45d9fe5b",
-      "rank": 2,
+      "rank": 3,
       "title": "He So Good",
       "url": "https://open.spotify.com/track/3d0m4OiVZVWLVqQjzwFib3"
     },
@@ -27,18 +36,9 @@
       "artist": "Teddy Killerz, Rouman",
       "cover": null,
       "preview": "https://p.scdn.co/mp3-preview/1869b125e76841ad55a49477d2a03c913d58377d",
-      "rank": 3,
+      "rank": 4,
       "title": "Smoke",
       "url": "https://open.spotify.com/track/1KOf7TufVlyet5ngYIIrpg"
-    },
-    {
-      "catalogIndex": 5,
-      "artist": "AC13, Rouman",
-      "cover": null,
-      "preview": "https://p.scdn.co/mp3-preview/6c3728af047f4298cfee701c8ed4606ad40b4e53",
-      "rank": 4,
-      "title": "Cinderblock",
-      "url": "https://open.spotify.com/track/3CCpHo6EjjTQM5uDu0WLAt"
     },
     {
       "catalogIndex": null,
