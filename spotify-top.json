@@ -2,7 +2,7 @@
   "provider": "Spotify",
   "artistId": "1l3F9u1ySUlZbp3cbl4ZmZ",
   "source": "https://open.spotify.com/embed/artist/1l3F9u1ySUlZbp3cbl4ZmZ",
-  "updatedAt": "2026-12-23T13:56:20.507358+00:00",
+  "updatedAt": "2026-12-24T13:59:37.957549+00:00",
   "tracks": [
     {
       "catalogIndex": 32,
@@ -16,7 +16,7 @@
     {
       "catalogIndex": null,
       "artist": "Rouman, Lowriderz",
-      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0240c3ba3f04f993a25dbafcf8",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0240c3ba3f04f993a25dbafcf8",
       "preview": "https://p.scdn.co/mp3-preview/5f382fd4c456a14a2046c18730845f0a1fa1fa05",
       "rank": 2,
       "title": "Destroy It",
@@ -70,7 +70,7 @@
     {
       "catalogIndex": null,
       "artist": "Rouman, Lowriderz",
-      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0240c3ba3f04f993a25dbafcf8",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0240c3ba3f04f993a25dbafcf8",
       "preview": "https://p.scdn.co/mp3-preview/9fe08b589023509720b175a385758a414a2211d5",
       "rank": 8,
       "title": "Break It Down",
@@ -86,13 +86,13 @@
       "url": "https://open.spotify.com/track/3GP5z4ReuCGpqbjP7NhTwz"
     },
     {
-      "catalogIndex": 33,
-      "artist": "Rouman",
+      "catalogIndex": 4,
+      "artist": "Rouman, Krot",
       "cover": null,
-      "preview": "https://p.scdn.co/mp3-preview/763bf04e05030e1aa785e19a89af5a7719f7ae41",
+      "preview": "https://p.scdn.co/mp3-preview/19c887ed53d756264f404e54c8eade2aea44ebc9",
       "rank": 10,
-      "title": "The Gun Go Wow",
-      "url": "https://open.spotify.com/track/5KD5xz54p4LjNXCszY4Bm8"
+      "title": "F**K Like a G",
+      "url": "https://open.spotify.com/track/4eGxIGQZsuo1uGA5mfBtcm"
     }
   ]
 }
