@@ -2,7 +2,7 @@
   "provider": "Spotify",
   "artistId": "1l3F9u1ySUlZbp3cbl4ZmZ",
   "source": "https://open.spotify.com/embed/artist/1l3F9u1ySUlZbp3cbl4ZmZ",
-  "updatedAt": "2026-12-24T13:59:37.957549+00:00",
+  "updatedAt": "2026-12-25T13:57:24.022461+00:00",
   "tracks": [
     {
       "catalogIndex": 32,
@@ -61,7 +61,7 @@
     {
       "catalogIndex": null,
       "artist": "Rouman",
-      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0295768ef9f759048c69d2a252",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0295768ef9f759048c69d2a252",
       "preview": "https://p.scdn.co/mp3-preview/c5b5bbd222bfbe539485b6c744d6848007106460",
       "rank": 7,
       "title": "You Wanna Hear It",
@@ -70,7 +70,7 @@
     {
       "catalogIndex": null,
       "artist": "Rouman, Lowriderz",
-      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0240c3ba3f04f993a25dbafcf8",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0240c3ba3f04f993a25dbafcf8",
       "preview": "https://p.scdn.co/mp3-preview/9fe08b589023509720b175a385758a414a2211d5",
       "rank": 8,
       "title": "Break It Down",
