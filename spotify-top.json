@@ -2,13 +2,13 @@
   "provider": "Spotify",
   "artistId": "1l3F9u1ySUlZbp3cbl4ZmZ",
   "source": "https://open.spotify.com/embed/artist/1l3F9u1ySUlZbp3cbl4ZmZ",
-  "updatedAt": "2026-12-27T13:28:19.832370+00:00",
+  "updatedAt": "2026-12-28T16:50:31.264658+00:00",
   "tracks": [
     {
       "catalogIndex": 32,
       "artist": "Teddy Killerz, Rouman",
       "cover": null,
-      "preview": "https://p.scdn.co/mp3-preview/cff7ac8ff778b0ce3069af0b035306376d86616d",
+      "preview": "https://p.scdn.co/mp3-preview/cff7ac8ff778b0ce3069af0b035306376d86616d.mp3",
       "rank": 1,
       "title": "Bassface",
       "url": "https://open.spotify.com/track/5TiSAIJWGorkvEoBMwAGRO"
@@ -17,7 +17,7 @@
       "catalogIndex": null,
       "artist": "Rouman, Lowriderz",
       "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0240c3ba3f04f993a25dbafcf8",
-      "preview": "https://p.scdn.co/mp3-preview/5f382fd4c456a14a2046c18730845f0a1fa1fa05",
+      "preview": "https://p.scdn.co/mp3-preview/5f382fd4c456a14a2046c18730845f0a1fa1fa05.mp3",
       "rank": 2,
       "title": "Destroy It",
       "url": "https://open.spotify.com/track/3A5HQHuigNfsB8NoUfZu6m"
@@ -26,7 +26,7 @@
       "catalogIndex": 16,
       "artist": "Teddy Killerz, Rouman",
       "cover": null,
-      "preview": "https://p.scdn.co/mp3-preview/1869b125e76841ad55a49477d2a03c913d58377d",
+      "preview": "https://p.scdn.co/mp3-preview/1869b125e76841ad55a49477d2a03c913d58377d.mp3",
       "rank": 3,
       "title": "Smoke",
       "url": "https://open.spotify.com/track/1KOf7TufVlyet5ngYIIrpg"
@@ -35,7 +35,7 @@
       "catalogIndex": 5,
       "artist": "AC13, Rouman",
       "cover": null,
-      "preview": "https://p.scdn.co/mp3-preview/6c3728af047f4298cfee701c8ed4606ad40b4e53",
+      "preview": "https://p.scdn.co/mp3-preview/6c3728af047f4298cfee701c8ed4606ad40b4e53.mp3",
       "rank": 4,
       "title": "Cinderblock",
       "url": "https://open.spotify.com/track/3CCpHo6EjjTQM5uDu0WLAt"
@@ -44,7 +44,7 @@
       "catalogIndex": 36,
       "artist": "Rouman",
       "cover": null,
-      "preview": "https://p.scdn.co/mp3-preview/a18920bb324be9355977ef18e87fc35c45d9fe5b",
+      "preview": "https://p.scdn.co/mp3-preview/a18920bb324be9355977ef18e87fc35c45d9fe5b.mp3",
       "rank": 5,
       "title": "He So Good",
       "url": "https://open.spotify.com/track/3d0m4OiVZVWLVqQjzwFib3"
@@ -52,8 +52,8 @@
     {
       "catalogIndex": null,
       "artist": "Rouman, Lowriderz",
-      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0240c3ba3f04f993a25dbafcf8",
-      "preview": "https://p.scdn.co/mp3-preview/9fe08b589023509720b175a385758a414a2211d5",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0240c3ba3f04f993a25dbafcf8",
+      "preview": "https://p.scdn.co/mp3-preview/9fe08b589023509720b175a385758a414a2211d5.mp3",
       "rank": 6,
       "title": "Break It Down",
       "url": "https://open.spotify.com/track/5KKCD9QqnXyI9fesqTufG9"
@@ -62,7 +62,7 @@
       "catalogIndex": 34,
       "artist": "Rouman",
       "cover": null,
-      "preview": "https://p.scdn.co/mp3-preview/fc0a468dd390f87b8efba21f2864f9a8bed5eb2a",
+      "preview": "https://p.scdn.co/mp3-preview/fc0a468dd390f87b8efba21f2864f9a8bed5eb2a.mp3",
       "rank": 7,
       "title": "Click Clack",
       "url": "https://open.spotify.com/track/4B4KhxZ5RdQkl60rDvjLA6"
@@ -70,8 +70,8 @@
     {
       "catalogIndex": null,
       "artist": "Rouman",
-      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0295768ef9f759048c69d2a252",
-      "preview": "https://p.scdn.co/mp3-preview/c5b5bbd222bfbe539485b6c744d6848007106460",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0295768ef9f759048c69d2a252",
+      "preview": "https://p.scdn.co/mp3-preview/c5b5bbd222bfbe539485b6c744d6848007106460.mp3",
       "rank": 8,
       "title": "You Wanna Hear It",
       "url": "https://open.spotify.com/track/2YdtiHe77VizpfI2XxdnZi"
@@ -80,7 +80,7 @@
       "catalogIndex": 9,
       "artist": "Rouman, Dominator, Logan D",
       "cover": null,
-      "preview": "https://p.scdn.co/mp3-preview/d969c79899de74e98da3eb2083e1514f41265689",
+      "preview": "https://p.scdn.co/mp3-preview/d969c79899de74e98da3eb2083e1514f41265689.mp3",
       "rank": 9,
       "title": "Filthy Dog - Rouman Remix",
       "url": "https://open.spotify.com/track/3GP5z4ReuCGpqbjP7NhTwz"
@@ -89,7 +89,7 @@
       "catalogIndex": 4,
       "artist": "Rouman, Krot",
       "cover": null,
-      "preview": "https://p.scdn.co/mp3-preview/19c887ed53d756264f404e54c8eade2aea44ebc9",
+      "preview": "https://p.scdn.co/mp3-preview/19c887ed53d756264f404e54c8eade2aea44ebc9.mp3",
       "rank": 10,
       "title": "F**K Like a G",
       "url": "https://open.spotify.com/track/4eGxIGQZsuo1uGA5mfBtcm"
